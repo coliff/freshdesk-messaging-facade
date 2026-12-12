@@ -31,9 +31,7 @@ jobs:
           node-version-file: ".nvmrc"
 
       - name: Install ESLint
-        run: |
-          npm install --no-package-lock --ignore-scripts --no-fund --no-audit
-          npm install --no-save --no-package-lock --ignore-scripts @microsoft/eslint-formatter-sarif@3.1.0 --no-fund --no-audit
+        run: npm install --no-package-lock --ignore-scripts --no-fund --no-audit
 
       - name: Run ESLint
         run: npx eslint .
